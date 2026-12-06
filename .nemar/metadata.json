@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Emanuel van den broeke": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.23690877.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.clinph.2023.06.018",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001212",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001212",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "8.29 GB (82 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 20 participants accompanying the publication by Gousset, Torta, Mouraux, Lambert and van den Broeke (Clinical Neurophysiology, 2023) on whether pinprick-induced gamma-band oscillations can serve as an electrophysiological marker of pinprick hypersensitivity in humans. Recordings were acquired with a Brain Products system at 1024 Hz and nose-referenced. Task labels (rerefprehfs, rerefposthfs, rerefprhfs) indicate recordings around high-frequency stimulation (HFS). The data are provided in BIDS format, converted from the original EEGLAB files.",
+  "methods_description": "EEG was recorded at 1024 Hz with a Brain Products system and referenced to the nose. Original EEGLAB .set files were converted to BrainVision float32 format with MNE-Python and pybv, preserving signal values and event markers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "gamma-band oscillations"
+    },
+    {
+      "term": "pinprick hypersensitivity"
+    },
+    {
+      "term": "pain"
+    },
+    {
+      "term": "high-frequency stimulation"
+    },
+    {
+      "term": "Hyperalgesia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006930"
+    }
+  ],
+  "source_hash": "f2b67ba3fbfab2f0aca2d632cb16862d0158b53f1ab619ca218b92b1902f0094"
+}
