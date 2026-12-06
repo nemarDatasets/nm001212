@@ -1,0 +1,46 @@
+# Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.. This deposit contains 20 participant(s); 40 EEG recording(s); task(s): rerefposthfs, rerefprehfs, rerefprhfs. Source record: https://figshare.com/articles/dataset/EEG_dataset_Pinprick-induced_gamma-band_oscillations_are_not_a_useful_electrophysiological_marker_of_pinprick_hypersensitivity_in_humans/23690877/2.
+Here we make the raw EEG data available belonging to the publication: S. Gousset, DM. Torta, A. Mouraux, J. Lambert, EN. van den Broeke, Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans, Clinical Neurophysiology, 2023. The files are .set files (EEGlab). Of note, the raw EEG signals are already referenced to a nose reference. The dataset contains N=20 participants. For more information please contact the corresponding author.
+
+This BIDS dataset contains 40 recordings (40 EEGLAB) from 20 subject labels, 9.0 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Emanuel van den broeke. "Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.". https://figshare.com/articles/dataset/EEG_dataset_Pinprick-induced_gamma-band_oscillations_are_not_a_useful_electrophysiological_marker_of_pinprick_hypersensitivity_in_humans/23690877/2. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+
+## Source
+Upstream record: Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset., https://doi.org/10.6084/m9.figshare.23690877.v2 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1016/j.clinph.2023.06.018
+
+## What was converted
+- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+
+- The source recordings were EEGLAB `.set` files (40 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 5.9e-08) and the 1681 event markers inside the recorded samples were preserved.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 1024.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 20 participant(s); 40 EEG recording(s); task(s): rerefposthfs, rerefprehfs, rerefprhfs; device (sidecar): Brain Products; sampling 1024.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
+
+## Licence basis
+
+The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.23690877.v2.
+
+## Ethics
+
+No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.

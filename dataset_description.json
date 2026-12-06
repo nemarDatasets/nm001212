@@ -1,0 +1,21 @@
+{
+  "Name": "Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Emanuel van den broeke"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.23690877.v2",
+      "URL": "https://figshare.com/articles/dataset/EEG_dataset_Pinprick-induced_gamma-band_oscillations_are_not_a_useful_electrophysiological_marker_of_pinprick_hypersensitivity_in_humans/23690877/2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.clinph.2023.06.018",
+    "https://figshare.com/articles/dataset/EEG_dataset_Pinprick-induced_gamma-band_oscillations_are_not_a_useful_electrophysiological_marker_of_pinprick_hypersensitivity_in_humans/23690877/2"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
