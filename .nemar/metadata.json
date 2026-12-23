@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.",
-  "description": "EEG recordings from 20 healthy volunteers during robot-controlled mechanical pinprick stimulation of the right volar forearm, acquired before and after high-frequency electrical stimulation (HFS) of the skin. The dataset supports investigation of whether pinprick-induced gamma-band oscillations can serve as an electrophysiological marker of pinprick hypersensitivity in humans.",
-  "methods_description": "EEG was recorded at 1024 Hz with 64 EEG channels plus additional external inputs, referenced to a nose reference. Mechanical pinprick stimulation was delivered by a robot to the right volar forearm before (pinprickprehfs) and after (pinprickposthfs) HFS. Source EEGLAB files were converted to BrainVision format with MNE-Python and pybv.",
+  "description": "EEG recordings from 20 healthy volunteers during robot-controlled mechanical pinprick stimulation of the right volar forearm, acquired before and after high-frequency electrical stimulation (HFS) of the skin. The dataset supports investigation of whether pinprick-induced gamma-band oscillations can serve as an electrophysiological marker of pinprick hypersensitivity in humans. Data were converted from the original EEGLAB format to BIDS-formatted BrainVision files.",
+  "methods_description": "EEG was recorded at 1024 Hz with 64 EEG channels plus additional external inputs, using a nose reference. Mechanical pinprick stimuli were delivered by a robot to the right volar forearm before (pinprickprehfs) and after (pinprickposthfs) high-frequency electrical stimulation of the skin. Source EEGLAB files were converted to BrainVision format with MNE-Python and pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,17 +20,15 @@
       "term": "gamma-band oscillations"
     },
     {
-      "term": "high-frequency electrical stimulation"
-    },
-    {
       "term": "Hyperalgesia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006930"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+      "term": "high-frequency electrical stimulation"
+    },
+    {
+      "term": "nociception"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8dd7da6e97c0f4304cc91dd5d024a02e75d9e9f1bebe8ab55ff59bc40ded32f9"
+  "source_hash": "986b4826571441d00a13b5cd6485c5b4026e27a24e2f0cb5a8f72de1461a402e"
 }
