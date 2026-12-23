@@ -17,6 +17,14 @@ The source EEGLAB `.set` files (1024 Hz) were rewritten as BrainVision (IEEE flo
 ## Not included
 The upstream archive provides no demographics; `participants.tsv` lists subject labels only.
 
+## Channel types and sampling rates
+Channel types in `channels.tsv`: EEG, MISC, TRIG. EEG sidecar `SamplingFrequency` values: 1024 Hz.
+
+## Directory layout
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE` at the top level.
+- `sub-<label>/eeg/`: signal files with their `_eeg.json`, `_channels.tsv` and `_events.tsv`/`.json` files; `sub-<label>/*_scans.tsv` lists them.
+- `derivatives/neuralreport/`: automated signal quality report.
+
 ## Source
 Upstream record: https://figshare.com/articles/dataset/EEG_dataset_Pinprick-induced_gamma-band_oscillations_are_not_a_useful_electrophysiological_marker_of_pinprick_hypersensitivity_in_humans/23690877/2 (DOI 10.6084/m9.figshare.23690877.v2, version 2), CC-BY-4.0. The figshare API record states no licence; CC-BY-4.0 is taken from the DataCite rights of the record DOI.
 Associated publication: https://doi.org/10.1016/j.clinph.2023.06.018
