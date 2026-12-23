@@ -1,0 +1,6 @@
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing

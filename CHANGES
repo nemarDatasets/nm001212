@@ -1,3 +1,8 @@
+1.1.0	2026-12-23
+  - Task labels replaced: 'rerefposthfs' is now 'pinprickposthfs'; 'rerefprehfs' and 'rerefprhfs' (the latter a garbled form of the accented upstream file names 'pré-HFS') are now 'pinprickprehfs'.
+  - channels.tsv: EXG1-EXG8 typed MISC and Status typed TRIG (were EEG); unsupported filter cutoffs removed.
+  - EEG sidecars: nose reference added, channel counts corrected, unsupported Manufacturer removed.
+  - Pinned SourceDatasets Version.
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
