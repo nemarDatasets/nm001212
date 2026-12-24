@@ -1,3 +1,7 @@
+1.1.1	2026-12-24
+  - sub-01: Status typed MISC (was TRIG) in both recordings, as it holds no trigger steps; MiscChannelCount and TriggerChannelCount of the two eeg.json updated.
+  - README: new section "Status channel of sub-01"; existing lines unchanged.
+
 1.1.0	2026-12-23
   - events.tsv: the 'value' column is now one dataset-wide code per trial_type label (codes differed between recordings).
   - Task labels replaced: 'rerefposthfs' is now 'pinprickposthfs'; 'rerefprehfs' and 'rerefprhfs' (the latter a garbled form of the accented upstream file names 'pré-HFS') are now 'pinprickprehfs'.

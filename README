@@ -20,6 +20,9 @@ The upstream archive provides no demographics; `participants.tsv` lists subject 
 ## Channel types and sampling rates
 Channel types in `channels.tsv`: EEG, MISC, TRIG. EEG sidecar `SamplingFrequency` values: 1024 Hz.
 
+## Status channel of sub-01 (added in 1.1.1)
+In both sub-01 recordings, `Status` holds no trigger steps. Its value differs from the previous sample in 94 % of samples (1906 and 3118 distinct values). Within 5 samples of each of the 78 `Comment/65535` events, no sample-to-sample change exceeds the recording's 99.9th percentile. After a 1-40 Hz band-pass, its correlation with each of the other 72 channels is at most |r| = 0.051. It is typed `MISC`. The `Status` channels of sub-02, sub-04, sub-11 and sub-17 were not checked and stay `TRIG`. Receipt: `code/receipts/2026-12-24_status-channel-sub-01.md`.
+
 ## Directory layout
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE` at the top level.
 - `sub-<label>/eeg/`: signal files with their `_eeg.json`, `_channels.tsv` and `_events.tsv`/`.json` files; `sub-<label>/*_scans.tsv` lists them.
