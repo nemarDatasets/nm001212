@@ -1,6 +1,6 @@
 # Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.
 
-EEG of healthy volunteers during robot-controlled mechanical pinprick stimulation of the right volar forearm, before and after high-frequency electrical stimulation (HFS) of the skin (Gousset et al., Clinical Neurophysiology, 2023). Task `pinprickprehfs` is the recording before HFS and `pinprickposthfs` the recording after HFS, following the upstream file names.
+Continuous EEG, re-referenced to the nose by the source authors, of healthy volunteers during robot-controlled mechanical pinprick stimulation of the right volar forearm, before and after high-frequency electrical stimulation (HFS) of the skin (Gousset et al., Clinical Neurophysiology, 2023). Task `pinprickprehfs` is the recording before HFS and `pinprickposthfs` the recording after HFS, following the upstream file names.
 
 ## Contents
 - 20 participants, 40 EEG recordings, 9.0 hours in total (from the sidecar `RecordingDuration` values).
@@ -9,13 +9,13 @@ EEG of healthy volunteers during robot-controlled mechanical pinprick stimulatio
 - Subject labels follow the upstream file numbering; no participant was added, merged or split.
 
 ## Signals
-The source EEGLAB `.set` files (1024 Hz) were rewritten as BrainVision (IEEE float32) with MNE-Python and pybv; sample values agree to float32 precision. The upstream record states that the raw signals are already referenced to a nose reference; its file names start with `reref`. Every recording has 64 EEG channels; the number of additional external inputs (EXG, typed MISC) and the presence of a Status channel differ between recordings as in the source files (see Channels above and `channels.tsv`).
+The source EEGLAB `.set` files (1024 Hz) were rewritten as BrainVision (IEEE float32) with MNE-Python and pybv; sample values agree to float32 precision. EEG was acquired at 1024 Hz with a 64-electrode BioSemi system (10-10 layout). The source authors re-referenced it offline to an external nose electrode before deposition, so the dataset is marked as a derivative; the upstream record otherwise calls the signals raw. Every recording has 64 EEG channels; the number of additional external inputs (EXG, typed MISC) and the presence of a Status channel differ between recordings as in the source files (see Channels above and `channels.tsv`).
 
 ## Events
-`events.tsv` keeps the markers of the source files verbatim; the record does not document the numeric codes.
+`trial_type` in `events.tsv` keeps the marker names of the source files; `value` is an integer code assigned in this conversion, the same for each name in every recording. The upstream record does not document the marker names.
 
 ## Not included
-The upstream archive provides no demographics; `participants.tsv` lists subject labels only.
+The upstream archive provides no per-participant demographics; `participants.tsv` lists subject labels only. The paper reports 4 men and 16 women aged 19-35 years.
 
 ## Channel types and sampling rates
 Channel types in `channels.tsv`: EEG, MISC, TRIG. EEG sidecar `SamplingFrequency` values: 1024 Hz.
@@ -32,7 +32,7 @@ Associated publication: https://doi.org/10.1016/j.clinph.2023.06.018
 Please cite the upstream record and the associated publication. Record creators: Emanuel van den broeke.
 
 ## Ethics
-The figshare record contains no ethics statement. The full text of the associated paper could not be retrieved when this deposit was prepared, so no approval is quoted and `EthicsApprovals` is not set.
+The associated paper (https://doi.org/10.1016/j.clinph.2023.06.018) states: "Approval for the experiment was obtained from the local Ethical Committee (Commission d’Éthique Biomédicale Hospitalo-Facultaire) of the Université catholique de Louvain (UCL) (B403201316436)." It also states that all participants signed an informed consent form.
 
 ## Licence
 CC-BY-4.0, see `LICENSE`.

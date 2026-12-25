@@ -1,3 +1,9 @@
+1.1.1	2026-12-25
+  - EthicsApprovals added, quoted from the associated paper.
+  - DatasetType set to derivative: the source authors re-referenced the EEG to the nose electrode before deposition.
+  - EEG sidecars: Manufacturer (BioSemi), 10-10 placement and 50 Hz power line frequency added from the paper.
+  - README: ethics, processing and event code statements updated.
+
 1.1.0	2026-12-23
   - events.tsv: the 'value' column is now one dataset-wide code per trial_type label (codes differed between recordings).
   - Task labels replaced: 'rerefposthfs' is now 'pinprickposthfs'; 'rerefprehfs' and 'rerefprhfs' (the latter a garbled form of the accented upstream file names 'pré-HFS') are now 'pinprickprehfs'.
