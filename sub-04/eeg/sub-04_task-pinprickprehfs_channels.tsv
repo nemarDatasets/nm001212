@@ -71,4 +71,4 @@ EXG5	MISC	uV	n/a	n/a	External electrode input, placement not documented	1024.0	g
 EXG6	MISC	uV	n/a	n/a	External electrode input, placement not documented	1024.0	good	n/a
 EXG7	MISC	uV	n/a	n/a	External electrode input, placement not documented	1024.0	good	n/a
 EXG8	MISC	uV	n/a	n/a	External electrode input, placement not documented	1024.0	good	n/a
-Status	TRIG	n/a	n/a	n/a	Status (trigger) channel	1024.0	good	n/a
+Status	MISC	n/a	n/a	n/a	Status channel of the source file with EXG1 subtracted from it, so it is no clean trigger. Status + EXG1 restores the trigger (see README)	1024.0	good	n/a
