@@ -1,3 +1,6 @@
+1.1.2	2026-12-30
+  - Status channel typed MISC instead of TRIG in the 8 recordings of sub-01, sub-02, sub-04 and sub-17, because it is no clean trigger there; channel counts in the 8 eeg.json files corrected. README: note on the Status channel. Recordings and events unchanged.
+
 1.1.1	2026-12-25
   - EthicsApprovals added, quoted from the associated paper.
   - DatasetType set to derivative: the source authors re-referenced the EEG to the nose electrode before deposition.

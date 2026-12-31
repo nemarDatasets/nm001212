@@ -22,6 +22,13 @@ The upstream archive provides no per-participant demographics; `participants.tsv
 ## Channel types and sampling rates
 Channel types in `channels.tsv`: EEG, MISC, TRIG. EEG sidecar `SamplingFrequency` values: 1024 Hz.
 
+## Status channel (added in 1.1.2)
+Ten recordings have a `Status` channel. Only in sub-11 (2 recordings) is it a clean trigger, typed `TRIG`. In the other 8 it is typed `MISC` since version 1.1.2:
+- sub-02, sub-04, sub-17: the values of `EXG1` were subtracted from `Status`, probably when the source authors re-referenced all channels, so it looks like an EEG signal. `Status` + `EXG1` restores the trigger: it rises by one unit at the events.
+- sub-01: `Status` holds no trigger steps. They cannot be restored, because `EXG1` is zero in both recordings.
+
+The event tables are not affected; use `events.tsv` for the event times.
+
 ## Directory layout
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE` at the top level.
 - `sub-<label>/eeg/`: signal files with their `_eeg.json`, `_channels.tsv` and `_events.tsv`/`.json` files; `sub-<label>/*_scans.tsv` lists them.
