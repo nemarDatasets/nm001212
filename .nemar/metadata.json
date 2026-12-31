@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pinprick-induced gamma-band oscillations are not a useful electrophysiological marker of pinprick hypersensitivity in humans: EEG dataset.",
-  "description": "Continuous 64-channel EEG recorded from 20 healthy volunteers during robot-controlled mechanical pinprick stimulation of the right volar forearm. Recordings were made before and after high-frequency electrical stimulation (HFS) of the skin, to test whether pinprick-induced gamma-band oscillations can serve as an electrophysiological marker of pinprick hypersensitivity. Data are re-referenced to a nose electrode and converted to BIDS as a derivative of the figshare release.",
-  "methods_description": "EEG was acquired at 1024 Hz with a 64-electrode BioSemi system (10-10 layout) during mechanical pinprick stimulation of the right volar forearm, before (pinprickprehfs) and after (pinprickposthfs) high-frequency electrical stimulation. The source authors re-referenced the data offline to an external nose electrode. For BIDS, the EEGLAB .set files were rewritten as BrainVision float32 files with MNE-Python and pybv.",
+  "description": "Continuous 64-channel EEG from 20 healthy volunteers recorded during robot-controlled mechanical pinprick stimulation of the right volar forearm, before and after high-frequency electrical stimulation (HFS) of the skin. The data accompany a study testing whether pinprick-induced gamma-band oscillations can serve as an electrophysiological marker of pinprick hypersensitivity. Signals were re-referenced to a nose electrode by the source authors and converted to BIDS in BrainVision format.",
+  "methods_description": "EEG was acquired at 1024 Hz with a 64-electrode BioSemi system (10-10 layout) during pinprick stimulation before (pinprickprehfs) and after (pinprickposthfs) high-frequency electrical stimulation. The source authors re-referenced the data offline to an external nose electrode. The source EEGLAB .set files were rewritten as BrainVision float32 with MNE-Python and pybv, with no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,10 +17,7 @@
       "term": "pinprick stimulation"
     },
     {
-      "term": "gamma-band oscillations"
-    },
-    {
-      "term": "high-frequency electrical stimulation"
+      "term": "gamma oscillations"
     },
     {
       "term": "Hyperalgesia",
@@ -28,9 +25,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006930"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+      "term": "high-frequency electrical stimulation"
+    },
+    {
+      "term": "pain"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "15c8910df7341bb2a42444235e1330d4d0f60c814826a17f91936e1f651658db"
+  "source_hash": "9dd8dd52359b53ae4c44eec0776ec302307a855e7fa9c9191b68e974d84ac71c"
 }
